@@ -12,4 +12,4 @@ A PostgreSQL database project for organizing departments, employee salary detail
 Run `schema.sql` in a PostgreSQL database to create the tables and view.
 
 ## Status
-Initial database schema. Sample data and additional payroll reports can be added later.
+Initial database schema. Sample data and additional payroll reports can be added later and more updates to come.
