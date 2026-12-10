@@ -30,4 +30,4 @@ SELECT e.employee_id, e.first_name, e.last_name, p.pay_period,
        e.base_salary + p.bonus - p.deductions AS net_salary,
        p.paid_at
 FROM employees e
-JOIN payroll p ON p.employee_id = e.employee_id;
+JOIN payroll p ON p.employee_id = e.employee_id
